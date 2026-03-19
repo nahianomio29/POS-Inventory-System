@@ -1,0 +1,29 @@
+//ID;Category;Type;Name;expDate;basePrice
+
+01;Drink;Soda;Coca Cola;2026-05;2.99
+02;Drink;Soda;Pepsi;2026-06;2.89
+03;Drink;Soda;Sprite;2026-07;2.79
+
+04;Food; ;Lays;2025-12;2.00
+05;Food; ;Pringles;2025-11;2.50
+06;Food; ;Doritos;2025-10;2.30
+
+07;Tobacco; ;Marlboro;2024-06;11.99
+08;Tobacco; ;Camel;2024-07;8.49
+09;Tobacco; ;Pall Mall;2024-08;7.99
+
+10;Drink;Alcohol;Bud Light;2025-09;3.00
+11;Drink;Alcohol;Heineken;2025-10;3.50
+12;Drink;Alcohol;Jack Daniels;2028-01;25.00
+
+13;Food;Hot Food;Hot Dog;2025-04;1.49
+14;Food;Hot;Pizza;2025-04;3.99
+15;Food;Hot65;Chicken Wings;2025-04;8.99
+
+16;Food;Organic;Apples;2025-05;2.99
+17;Food;Organic;Carrots;2025-05;1.99
+18;Food;Organic;Spinach;2025-12;3.99
+
+19;Lottery; ;Mega Million;2030-01;2.00
+20;Lottery; ;Multi Millionaire;2050-04;20.00
+21;Lottery; ;Cash Advance;2021-07;05.00
